@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Om Varma | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">&lt;Om /&gt;</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge animate-in">Software Developer</div>
+      <h1 class="hero-title animate-in">
+        Hi, I'm <span class="gradient-text">Om Varma</span>
+      </h1>
+      <p class="hero-subtitle animate-in">
+        Building scalable <span class="typed" id="typed"></span>
+      </p>
+      <p class="hero-description animate-in">
+        Experienced in SaaS applications, payment integrations, and AI-driven automation.
+        Skilled in React.js, Ruby on Rails, and subscription billing systems.
+      </p>
+      <div class="hero-cta animate-in">
+        <a href="#contact" class="btn btn-primary">
+          <i class="fas fa-paper-plane"></i> Get In Touch
+        </a>
+        <a href="#projects" class="btn btn-outline">
+          <i class="fas fa-code"></i> View Work
+        </a>
+      </div>
+      <div class="hero-stats animate-in">
+        <div class="stat">
+          <span class="stat-number" data-target="3">0</span>+
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="5">0</span>+
+          <span class="stat-label">Payment Gateways</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="60">0</span>%
+          <span class="stat-label">Performance Boost</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="section-number">01.</span> About Me
+      </h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a <strong>Software Developer</strong> at <strong>Ordway Labs</strong>, where I build
+            scalable SaaS applications and payment systems that power subscription billing workflows.
+            My journey in tech started with a diploma in Electronics and Telecommunication, which led me
+            to a B.E. from Pune Institute of Computer Technology.
+          </p>
+          <p>
+            I specialize in crafting seamless user experiences with <strong>React.js</strong> and building
+            robust backend systems with <strong>Ruby on Rails</strong>. I've integrated multiple payment
+            gateways including <strong>Stripe, Google Pay, Payarc, Heartland, and Adyen</strong>, and recently
+            developed AI-powered automation systems using <strong>Python and GPT</strong>.
+          </p>
+          <p>
+            I'm passionate about solving complex engineering challenges, optimizing performance, and
+            building products that make a real impact.
+          </p>
+        </div>
+        <div class="about-card reveal">
+          <div class="about-card-inner">
+            <div class="about-info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span class="label">Email</span>
+                <span class="value">om.varma29@gmail.com</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <span class="label">Phone</span>
+                <span class="value">+91 9146182440</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <span class="label">Location</span>
+                <span class="value">Pune, India</span>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-building"></i>
+              <div>
+                <span class="label">Company</span>
+                <span class="value">Ordway Labs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="section-number">02.</span> Experience
+      </h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">
+            <i class="fas fa-arrow-up"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Software Developer <span class="promotion-badge">Promoted</span></h3>
+                <p class="company">Ordway Labs</p>
+              </div>
+              <span class="timeline-date">Aug 2025 – Present</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Developed an AI-based one-click subscription creation system using Python and GPT, enabling automated extraction of structured data from documents and significantly reducing onboarding effort.</li>
+              <li>Contributed to the design and development of a new payment gateway system, implementing automated mapping of incoming transactions with system invoices.</li>
+              <li>Introduced a Global Search feature to streamline navigation across modules, enabling quick access to settings and pages.</li>
+              <li>Collaborated with cross-functional teams in Agile to integrate AI-driven automation into subscription billing workflows.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span><span>GPT</span><span>AI Automation</span><span>Payment Systems</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3>Associate Software Developer</h3>
+                <p class="company">Ordway Labs</p>
+              </div>
+              <span class="timeline-date">Jul 2023 – Jul 2025</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Improved application performance by 60% by implementing server-side pagination and optimizing React.js components.</li>
+              <li>Integrated multiple payment gateways including Stripe, Google Pay, Payarc, and Heartland, improving payment success rate.</li>
+              <li>Designed and implemented scalable payment gateway features for secure transaction processing across subscription billing systems.</li>
+              <li>Developed backend APIs for external payment updates and system integrations.</li>
+              <li>Reduced production issues by 15% through proactive debugging and root cause analysis.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>React.js</span><span>Ruby on Rails</span><span>Stripe</span><span>REST APIs</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="section-number">03.</span> Skills & Technologies
+      </h2>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <div class="skill-category-icon"><i class="fas fa-code"></i></div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">JavaScript</span>
+            <span class="skill-tag" data-level="85">Ruby</span>
+            <span class="skill-tag" data-level="80">Python</span>
+            <span class="skill-tag" data-level="80">SQL</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-category-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Web Development</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">React.js</span>
+            <span class="skill-tag" data-level="85">Material UI</span>
+            <span class="skill-tag" data-level="88">Ruby on Rails</span>
+            <span class="skill-tag" data-level="85">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-category-icon"><i class="fas fa-database"></i></div>
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="82">MySQL</span>
+            <span class="skill-tag" data-level="85">PostgreSQL</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-category-icon"><i class="fas fa-robot"></i></div>
+          <h3>AI & Automation</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="80">GPT Integration</span>
+            <span class="skill-tag" data-level="78">Document Extraction</span>
+            <span class="skill-tag" data-level="82">Workflow Automation</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-category-icon"><i class="fas fa-credit-card"></i></div>
+          <h3>Payments & Billing</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">Stripe</span>
+            <span class="skill-tag" data-level="82">Heartland</span>
+            <span class="skill-tag" data-level="80">Adyen</span>
+            <span class="skill-tag" data-level="80">Payarc</span>
+            <span class="skill-tag" data-level="85">Google Pay</span>
+            <span class="skill-tag" data-level="88">Subscription Billing</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-category-icon"><i class="fas fa-tools"></i></div>
+          <h3>Tools & Practices</h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="90">Git & GitHub</span>
+            <span class="skill-tag" data-level="85">VS Code</span>
+            <span class="skill-tag" data-level="80">Postman</span>
+            <span class="skill-tag" data-level="78">DBeaver</span>
+            <span class="skill-tag" data-level="88">Agile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="section-number">04.</span> Projects
+      </h2>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-card-header">
+            <div class="project-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+            <span class="project-year">2026</span>
+          </div>
+          <h3>Invoice-based Payment Automation System</h3>
+          <p>
+            Built an automated invoice-based payment processing system to streamline financial
+            operations and reduce manual intervention in payment workflows.
+          </p>
+          <ul class="project-highlights">
+            <li>Implemented intelligent matching logic between incoming transactions and invoice records for accuracy and faster processing.</li>
+            <li>Developed backend services using Ruby on Rails and REST APIs for scalable and reliable payment automation.</li>
+          </ul>
+          <div class="project-tags">
+            <span>Ruby on Rails</span><span>REST APIs</span><span>Payment Processing</span><span>Automation</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card-header">
+            <div class="project-icon"><i class="fas fa-file-contract"></i></div>
+            <span class="project-year">2025</span>
+          </div>
+          <h3>Contract Capture Automation System</h3>
+          <p>
+            Built a contract data extraction system to automatically capture structured information
+            such as billing terms, vendor details, and payment conditions from unstructured documents.
+          </p>
+          <ul class="project-highlights">
+            <li>Designed parsing and normalization logic to standardize extracted contract data for downstream processing.</li>
+            <li>Enabled integration of contract-derived data into subscription and payment workflows, reducing manual data entry.</li>
+          </ul>
+          <div class="project-tags">
+            <span>Python</span><span>GPT</span><span>Data Extraction</span><span>NLP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="section-number">05.</span> Education
+      </h2>
+      <div class="education-grid">
+        <div class="education-card reveal">
+          <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="education-info">
+            <h3>B.E. Electronics and Telecommunications Engineering</h3>
+            <p class="institution">Pune Institute Of Computer Technology, Pune</p>
+            <p class="edu-date">Jan 2020 – June 2023</p>
+            <div class="edu-score">
+              <span class="score-label">GPA</span>
+              <span class="score-value">8.9</span>
+            </div>
+          </div>
+        </div>
+        <div class="education-card reveal">
+          <div class="education-icon"><i class="fas fa-award"></i></div>
+          <div class="education-info">
+            <h3>Diploma in Electronics and Telecommunication</h3>
+            <p class="institution">Government Polytechnic Pune, Pune</p>
+            <p class="edu-date">Aug 2017 – Dec 2019</p>
+            <div class="edu-score">
+              <span class="score-label">Percentage</span>
+              <span class="score-value">88.48%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="certifications reveal">
+        <h3 class="cert-title"><i class="fas fa-certificate"></i> Certifications</h3>
+        <div class="cert-item">
+          <span class="cert-name">Advanced SQL Certificate</span>
+          <span class="cert-issuer">HackerRank</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="section-number">06.</span> Get In Touch
+      </h2>
+      <div class="contact-content reveal">
+        <p class="contact-description">
+          I'm always open to discussing new projects, creative ideas, or opportunities to be part of
+          something amazing. Feel free to reach out!
+        </p>
+        <div class="contact-cards">
+          <a href="mailto:om.varma29@gmail.com" class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <span class="contact-card-label">Email</span>
+            <span class="contact-card-value">om.varma29@gmail.com</span>
+          </a>
+          <a href="tel:+919146182440" class="contact-card">
+            <i class="fas fa-phone"></i>
+            <span class="contact-card-label">Phone</span>
+            <span class="contact-card-value">+91 9146182440</span>
+          </a>
+          <a href="https://linkedin.com/in/om-varma" target="_blank" rel="noopener" class="contact-card">
+            <i class="fab fa-linkedin"></i>
+            <span class="contact-card-label">LinkedIn</span>
+            <span class="contact-card-value">Om Varma</span>
+          </a>
+          <a href="https://github.com/Omvarma02" target="_blank" rel="noopener" class="contact-card">
+            <i class="fab fa-github"></i>
+            <span class="contact-card-label">GitHub</span>
+            <span class="contact-card-value">Omvarma02</span>
+          </a>
+        </div>
+        <a href="mailto:om.varma29@gmail.com" class="btn btn-primary btn-lg">
+          <i class="fas fa-paper-plane"></i> Say Hello
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by <span class="gradient-text">Om Varma</span></p>
+      <p class="footer-sub">&copy; 2026 All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
